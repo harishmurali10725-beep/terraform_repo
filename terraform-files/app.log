@@ -1,0 +1,20 @@
+2026-03-05 11:15:15,160 - INFO - Found credentials in environment variables.
+2026-03-05 11:15:15,415 - INFO - Application started
+2026-03-05 11:15:15,415 - WARNING - This is a warning
+2026-03-05 11:15:15,416 - ERROR - This is an error
+2026-03-05 11:15:16,640 - INFO - Logs uploaded to s3://habibi-321-123/logs/20260305_111515_app.log
+2026-03-05 11:30:49,574 - INFO - Found credentials in environment variables.
+2026-03-05 11:30:49,797 - INFO - Application started
+2026-03-05 11:30:49,799 - WARNING - This is a warning
+2026-03-05 11:30:49,799 - ERROR - This is an error
+2026-03-05 11:30:50,937 - INFO - Logs uploaded to s3://habibi-321-123/logs/20260305_113049_app.log
+2026-03-05 12:14:51,034 - INFO - Found credentials in environment variables.
+2026-03-05 12:14:51,134 - INFO - Application started
+2026-03-05 12:14:51,134 - WARNING - This is a warning
+2026-03-05 12:14:51,135 - ERROR - This is an error
+2026-03-05 12:14:52,294 - INFO - Logs uploaded to s3://habibi-321-123/logs/20260305_121451_app.log
+2026-03-05 12:15:27,193 - INFO - Found credentials in environment variables.
+2026-03-05 12:15:27,304 - INFO - Application started
+2026-03-05 12:15:27,305 - WARNING - This is a warning
+2026-03-05 12:15:27,306 - ERROR - This is an error
+2026-03-05 12:15:28,415 - INFO - Logs uploaded to s3://habibi-321-123/logs/20260305_121527_app.log
